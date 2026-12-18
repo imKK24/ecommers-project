@@ -13,6 +13,10 @@ app.get("/", (req, res) => {
     res.send("e-commerce API is running")
 })
 
+app.get("/data", (req, res) => {
+    res.send("data route is running")
+})
+
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
