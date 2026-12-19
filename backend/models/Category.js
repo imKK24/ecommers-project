@@ -1,0 +1,23 @@
+const mongoose = require('mongoose')
+
+const CategorySchema = new mongoose.Schema(
+    {
+        name: {
+            type: {
+                type: String,
+                required: true,
+                unique: true
+            }
+        },
+
+        description: {
+            type: String,
+            required: true
+        }
+    },
+    {timestamps: true}
+)
+
+const Category = mongoose.model("Category", CategorySchema)
+
+module.export = Category
