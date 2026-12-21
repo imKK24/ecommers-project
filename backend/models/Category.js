@@ -20,4 +20,4 @@ const CategorySchema = new mongoose.Schema(
 
 const Category = mongoose.model("Category", CategorySchema)
 
-module.export = Category
+module.exports = Category
