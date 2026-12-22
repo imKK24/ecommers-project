@@ -18,7 +18,7 @@ const ProductSchema = new mongoose.Schema({
     },
 
     stock: {
-        type: String,
+        type: Number,
         required: true,
         min: 0
     },
@@ -30,7 +30,7 @@ const ProductSchema = new mongoose.Schema({
 
     category: {
         type: mongoose.Schema.Types.ObjectId,
-        ref: "category",
+        ref: "Category",
         required: true
     }
 },
